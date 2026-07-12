@@ -71,3 +71,4 @@ while true do
         end
     end
     task.wait(0.5)
+end
